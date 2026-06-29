@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">obra-control</string>
+    <string name="title_activity_main">obra-control</string>
+    <string name="package_name">com.obracontrol.app</string>
+    <string name="custom_url_scheme">com.obracontrol.app</string>
+</resources>
